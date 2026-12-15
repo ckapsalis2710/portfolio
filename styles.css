@@ -208,9 +208,15 @@ h1, h2, h3, h4 {
 
 .home-subtitle {
     font-size: 1.5rem;
-    margin-bottom: 40px;
+    margin-bottom: 12px;
     color: var(--light-text);
     font-weight: 300;
+}
+
+.home-stack {
+    margin-bottom: 40px;
+    font-weight: 500;
+    text-wrap: balance;
 }
 
 .light-section .home-subtitle {
@@ -278,15 +284,17 @@ h1, h2, h3, h4 {
 }
 
 .skills-categories {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 30px;
     margin-top: 30px;
 }
 
-.skills-category {
-    flex: 1;
-    min-width: 300px;
+.skills-category:not(.ai-category) {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
 }
 
 .skill-item img {
@@ -309,6 +317,7 @@ h1, h2, h3, h4 {
 
 .skills-grid {
     display: grid;
+    align-content: start;
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
     gap: 20px;
 }
@@ -317,7 +326,7 @@ h1, h2, h3, h4 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 15px;
+    padding: 15px 6px;
     background-color: rgba(52, 73, 94, 0.3);
     border-radius: 8px;
     transition: transform 0.3s, box-shadow 0.3s;
@@ -347,7 +356,7 @@ h1, h2, h3, h4 {
 
 /* AI Augmented Development */
 .ai-category {
-    flex: 1 0 100%;
+    grid-column: 1 / -1;
     min-width: 100%;
     margin-top: 10px;
     padding: 30px;
@@ -411,16 +420,27 @@ h1, h2, h3, h4 {
 }
 
 .ai-tools-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 18px;
     position: relative;
     z-index: 1;
 }
 
-@media (min-width: 900px) {
-    .ai-tools-grid {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
+.ai-tool {
+    flex: 0 0 calc((100% - 3 * 18px) / 4);
+}
+
+@media (min-width: 1080px) {
+    .ai-tool {
+        flex-basis: calc((100% - 6 * 18px) / 7);
+    }
+}
+
+@media (max-width: 660px) {
+    .ai-tool {
+        flex-basis: calc((100% - 18px) / 2);
     }
 }
 
@@ -429,7 +449,7 @@ h1, h2, h3, h4 {
     flex-direction: column;
     align-items: center;
     gap: 5px;
-    padding: 22px 15px;
+    padding: 22px 8px;
     border-radius: 14px;
     background-color: rgba(18, 18, 18, 0.6);
     border: 1px solid rgba(255, 255, 255, 0.07);
@@ -529,12 +549,17 @@ h1, h2, h3, h4 {
 }
 
 .experience-title {
+    overflow-wrap: anywhere;
     font-size: 1.5rem;
     margin-bottom: 10px;
     color: var(--accent-color);
 }
 
 .experience-role {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 16px;
     font-size: 1.1rem;
     margin-bottom: 15px;
     color: var(--light-text);
@@ -548,6 +573,15 @@ h1, h2, h3, h4 {
     line-height: 1.6;
     margin-bottom: 20px;
     color: var(--light-text);
+}
+
+ul.experience-description {
+    padding-left: 1.25em;
+}
+
+.experience-description li + li,
+.project-description p + p {
+    margin-top: 0.6em;
 }
 
 .experience-item h4 {
@@ -659,6 +693,10 @@ h1, h2, h3, h4 {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
+.featured-project {
+    border-top: 3px solid var(--accent-color);
+}
+
 .project-header {
     margin-bottom: 20px;
     border-bottom: 2px solid var(--accent-color);
@@ -740,9 +778,10 @@ h1, h2, h3, h4 {
     }
 }
 
-/* Thumbnaul images */
+/* Screenshot thumbnails */
 .thumbnail-container {
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
     margin-top: 15px;
 }
@@ -872,8 +911,8 @@ h1, h2, h3, h4 {
         font-size: 2rem;
     }
     
-    .skills-category {
-        min-width: 100%;
+    .skills-categories {
+        grid-template-columns: 1fr;
     }
     
     .ai-category {

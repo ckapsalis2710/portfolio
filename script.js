@@ -35,7 +35,7 @@ function scrollToSection(sectionId) {
         document.querySelectorAll('.nav-link').forEach(link => {
             link.classList.remove('active');
         });
-        document.querySelector(`.nav-link[href="#${sectionId}"]`).classList.add('active');
+        document.querySelector(`.nav-link[href="#${sectionId}"]`)?.classList.add('active');
     }
 }
 
@@ -44,11 +44,23 @@ function changeImage(thumb, newSrc) {
     const projectScreenshot = thumb.closest('.project-screenshot');
     const mainScreenshot = projectScreenshot.querySelector('.main-screenshot');
     mainScreenshot.src = newSrc;
+    mainScreenshot.alt = thumb.alt;
     
     // Update active thumbnail
     projectScreenshot.querySelectorAll('.thumbnail').forEach(tn => tn.classList.remove('active'));
     thumb.classList.add('active');
 }
+
+document.querySelectorAll('.thumbnail').forEach(thumb => {
+    thumb.tabIndex = 0;
+    thumb.setAttribute('role', 'button');
+    thumb.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            thumb.click();
+        }
+    });
+});
 
 // Handle scroll events to update active section
 window.addEventListener('scroll', function() {
@@ -65,7 +77,7 @@ window.addEventListener('scroll', function() {
             document.querySelectorAll('.nav-link').forEach(link => {
                 link.classList.remove('active');
             });
-            document.querySelector(`.nav-link[href="#${id}"]`).classList.add('active');
+            document.querySelector(`.nav-link[href="#${id}"]`)?.classList.add('active');
         }
     });
 });

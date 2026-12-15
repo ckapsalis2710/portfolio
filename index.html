@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Christos Kapsalis - Full-Stack JavaScript Developer specializing in React.js and Node.js">
-    <meta name="keywords" content="Full-Stack Developer, React, Node.js, JavaScript">
-    <title>Full-Stack Developer Portfolio</title>
+    <title>Christos Kapsalis | Full-Stack Software Engineer</title>
+    <meta name="description" content="Full-Stack Software Engineer with 8+ years of professional experience and a focus on JavaScript, TypeScript, React.js and Node.js. Explore my professional experience, technical skills, projects, live demos and GitHub repositories.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Christos Kapsalis | Full-Stack Software Engineer">
+    <meta property="og:description" content="Full-Stack Software Engineer with 8+ years of professional experience and a focus on JavaScript, TypeScript, React.js and Node.js. Explore my professional experience, technical skills, projects, live demos and GitHub repositories.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Christos Kapsalis | Full-Stack Software Engineer">
+    <meta name="twitter:description" content="Full-Stack Software Engineer with 8+ years of professional experience and a focus on JavaScript, TypeScript, React.js and Node.js. Explore my professional experience, technical skills, projects, live demos and GitHub repositories.">
     <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -23,8 +28,8 @@
             <nav class="nav-links">
                 <a href="#about" class="nav-link">About</a>
                 <a href="#skills" class="nav-link">Skills</a>
-                <a href="#experience" class="nav-link">Work</a>
                 <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Work</a>
                 <a href="#contact" class="nav-link">Contact</a>
                 <a href="#resume" class="nav-link">Resume</a>
             </nav>
@@ -34,8 +39,9 @@
         <section class="section dark-section" id="home">
             <div class="home-content">
                 <h1 class="home-title">Christos Kapsalis</h1>
-                <h2 class="home-subtitle">Full-Stack Software Developer</h2>
-                <a href="#experience" class="btn">Show My Work</a>
+                <h2 class="home-subtitle">Full-Stack Software Engineer</h2>
+                <p class="home-stack">JavaScript | TypeScript | React.js | Node.js</p>
+                <a href="#projects" class="btn">Show My Work</a>
             </div>
             <div class="scroll-down" onclick="scrollToSection('about')">
                 <i class="fas fa-chevron-down"></i>
@@ -46,9 +52,10 @@
         <section class="section light-section" id="about">
             <div class="about-content">
                 <h2 class="section-title">About Me</h2>
-                <p class="about-text">
-                    <b>Full-stack developer</b> with 8+ years of hands-on experience across the entire development lifecycle, building <b>responsive web applications</b>. Strong front-end expertise in <b>JavaScript (ES6+), React.js, HTML5 and CSS3</b>, with back-end development experience in <b>Node.js, Java, Lua, PHP and RESTful API-driven systems</b>. Experienced in <b>modern full-stack JavaScript development</b> through project-based application development, with hands-on experience in the <b>React ecosystem (Redux, TypeScript, Next.js, Jest, React Testing Library)</b> and <b>Node.js/Express.js</b>, including <b>PostgreSQL, Redis, JWT authentication</b> and <b>WebSockets</b>. Proven background in agile workflows, collaborative development, and technical problem-solving. Open to opportunities where I can contribute to modern web applications while continuing to grow as a full-stack JavaScript engineer.
-                </p>
+                <p class="about-text"><b>Full-Stack Software Engineer</b> with 8+ years of professional experience across the entire software development lifecycle, building responsive web applications and complex software systems.</p>
+                <p class="about-text">My current focus is modern full-stack JavaScript development, particularly <b>JavaScript, TypeScript, React.js and Node.js</b>. Through advanced training and independent application development, I have gained hands-on experience in building responsive, real-time and full-stack web applications.</p>
+                <p class="about-text">My professional background includes extensive experience at <b>Nokia</b>, strong frontend development skills and backend development experience in Java, Lua and PHP, complemented by a solid foundation in software architecture, testing, agile workflows and collaborative development.</p>
+                <p class="about-text">I am passionate about building scalable, reliable and user-friendly software solutions.</p>
             </div>
             <div class="scroll-down" onclick="scrollToSection('skills')">
                 <i class="fas fa-chevron-down"></i>
@@ -61,9 +68,7 @@
                 <h2 class="section-title">My Skills</h2>
                 <div class="skills-categories">
                     <div class="skills-category">
-
-                    	<!-- Front-end skills -->
-                        <h3 class="category-title">Front-End</h3>
+                        <h3 class="category-title">Frontend Development</h3>
                         <div class="skills-grid">
                             <div class="skill-item">
                                 <i class="fab fa-js skill-icon"></i>
@@ -74,9 +79,13 @@
                                 <span class="skill-name">React</span>
                             </div>
                             <div class="skill-item">
-							    <i class="devicon-typescript-plain skill-icon"></i>
-							    <span class="skill-name">TypeScript</span>
-							</div>
+                                <i class="devicon-typescript-plain skill-icon"></i>
+                                <span class="skill-name">TypeScript</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-nextjs-plain skill-icon"></i>
+                                <span class="skill-name">Next.js</span>
+                            </div>
                             <div class="skill-item">
                                 <i class="devicon-redux-original skill-icon"></i>
                                 <span class="skill-name">Redux</span>
@@ -106,39 +115,17 @@
                                 <span class="skill-name">HTML5</span>
                             </div>
                             <div class="skill-item">
-                                <i class="fas fa-vial skill-icon"></i> 
-                                <span class="skill-name">Unit Testing</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="devicon-jest-plain skill-icon"></i>
-                                <span class="skill-name">Jest Testing</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-puzzle-piece skill-icon" ></i>
-                                <span class="skill-name">React Testing Library</span>
-                            </div>
-                            <div class="skill-item">
                                 <i class="devicon-bootstrap-plain skill-icon"></i>
                                 <span class="skill-name">Bootstrap</span>
                             </div>
                             <div class="skill-item">
                                 <i class="fas fa-mobile-alt skill-icon"></i>
-                                <span class="skill-name">Responsive</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-file-code skill-icon"></i>
-                                <span class="skill-name">XML/JSON</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-sync-alt skill-icon"></i>
-                                <span class="skill-name">AJAX</span>
+                                <span class="skill-name">Responsive Design</span>
                             </div>
                         </div>
                     </div>
-
-                    <!-- Back-end skills -->
                     <div class="skills-category">
-                        <h3 class="category-title">Back-End</h3>
+                        <h3 class="category-title">Backend Development</h3>
                         <div class="skills-grid">
                             <div class="skill-item">
                                 <i class="fab fa-node-js skill-icon"></i>
@@ -149,10 +136,6 @@
                                 <span class="skill-name">Express.js</span>
                             </div>
                             <div class="skill-item">
-							    <i class="devicon-nextjs-plain skill-icon"></i>
-							    <span class="skill-name">Next.js</span>
-							</div>
-                            <div class="skill-item">
                                 <i class="devicon-lua-plain skill-icon"></i>
                                 <span class="skill-name">Lua</span>
                             </div>
@@ -161,16 +144,8 @@
                                 <span class="skill-name">Java</span>
                             </div>
                             <div class="skill-item">
-                                <i class="devicon-java-plain skill-icon"></i>
-                                <span class="skill-name">JUnit</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-vial skill-icon"></i> 
-                                <span class="skill-name">Unit Testing</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-database skill-icon"></i>
-                                <span class="skill-name">SQL</span>
+                                <i class="devicon-spring-plain skill-icon"></i>
+                                <span class="skill-name">Spring</span>
                             </div>
                             <div class="skill-item">
                                 <i class="fab fa-php skill-icon"></i>
@@ -184,24 +159,35 @@
                                 <i class="devicon-c-plain skill-icon"></i>
                                 <span class="skill-name">C</span>
                             </div>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3 class="category-title">Databases &amp; Caching</h3>
+                        <div class="skills-grid">
                             <div class="skill-item">
-                                <i class="fas fa-file-code skill-icon"></i>
-                                <span class="skill-name">Regex</span>
+                                <i class="fas fa-database skill-icon"></i>
+                                <span class="skill-name">SQL</span>
                             </div>
                             <div class="skill-item">
-                                <i class="fas fa-exchange-alt skill-icon"></i>
-                                <span class="skill-name">RESTful APIs</span>
+                                <i class="devicon-postgresql-plain skill-icon"></i>
+                                <span class="skill-name">PostgreSQL</span>
                             </div>
                             <div class="skill-item">
-                                <i class="fas fa-plug skill-icon"></i>
-                                <span class="skill-name">WebSockets</span>
+                                <i class="devicon-redis-plain skill-icon"></i>
+                                <span class="skill-name">Redis</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-mysql-plain skill-icon"></i>
+                                <span class="skill-name">MySQL</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-sqlite-plain skill-icon"></i>
+                                <span class="skill-name">SQLite</span>
                             </div>
                         </div>
                     </div>
-
-                    <!-- DevOps & Tools -->
                     <div class="skills-category">
-                        <h3 class="category-title">DevOps & Tools</h3>
+                        <h3 class="category-title">DevOps &amp; Deployment</h3>
                         <div class="skills-grid">
                             <div class="skill-item">
                                 <i class="fab fa-docker skill-icon"></i>
@@ -212,46 +198,17 @@
                                 <span class="skill-name">Kubernetes</span>
                             </div>
                             <div class="skill-item">
-                                <i class="fab fa-git-alt skill-icon"></i>
-                                <span class="skill-name">Git</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-code-branch skill-icon"></i>
-                                <span class="skill-name">SVN</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-robot skill-icon"></i>
-                                <span class="skill-name">Robot</span>
-                            </div>
-                            <div class="skill-item">
                                 <i class="devicon-jenkins-plain skill-icon"></i>
                                 <span class="skill-name">Jenkins</span>
                             </div>
                             <div class="skill-item">
-                                <i class="fas fa-database skill-icon"></i>
-                                <span class="skill-name">DB Tools</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-tools skill-icon"></i>
-                                <span class="skill-name">Dev Tools</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="devicon-postman-plain skill-icon"></i>
-                                <span class="skill-name">Postman</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-network-wired skill-icon"></i>
-                                <span class="skill-name">Wireshark</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-pencil-ruler skill-icon"></i>
-                                <span class="skill-name">Balsamiq</span>
+                                <i class="fas fa-infinity skill-icon"></i>
+                                <span class="skill-name">CI/CD</span>
                             </div>
                         </div>
                     </div>
-
                     <div class="skills-category">
-                        <h3 class="category-title">Security & Authentication</h3>
+                        <h3 class="category-title">Security &amp; Authentication</h3>
                         <div class="skills-grid">
                             <div class="skill-item">
                                 <i class="fas fa-key skill-icon"></i>
@@ -263,22 +220,83 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- IDEs & Other -->
                     <div class="skills-category">
-                        <h3 class="category-title">IDEs & Other</h3>
+                        <h3 class="category-title">Version Control</h3>
                         <div class="skills-grid">
                             <div class="skill-item">
-                                <i class="devicon-visualstudio-plain skill-icon"></i>
-                                <span class="skill-name">Visual Studio</span>
+                                <i class="fab fa-git-alt skill-icon"></i>
+                                <span class="skill-name">Git</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-code-branch skill-icon"></i>
+                                <span class="skill-name">SVN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3 class="category-title">APIs &amp; Data Formats</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fas fa-exchange-alt skill-icon"></i>
+                                <span class="skill-name">RESTful APIs</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-plug skill-icon"></i>
+                                <span class="skill-name">WebSockets</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-file-code skill-icon"></i>
+                                <span class="skill-name">XML / JSON / SVI</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-sync-alt skill-icon"></i>
+                                <span class="skill-name">AJAX</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-file-code skill-icon"></i>
+                                <span class="skill-name">Regex</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3 class="category-title">Testing</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fas fa-vial skill-icon"></i>
+                                <span class="skill-name">Unit Testing</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-jest-plain skill-icon"></i>
+                                <span class="skill-name">Jest</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-puzzle-piece skill-icon" ></i>
+                                <span class="skill-name">React Testing Library</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-java-plain skill-icon"></i>
+                                <span class="skill-name">JUnit</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-robot skill-icon"></i>
+                                <span class="skill-name">Robot Framework</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3 class="category-title">Development Tools &amp; Methodologies</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="devicon-vscode-plain skill-icon"></i>
+                                <span class="skill-name">VS Code</span>
                             </div>
                             <div class="skill-item">
                                 <i class="devicon-eclipse-plain skill-icon"></i>
                                 <span class="skill-name">Eclipse</span>
                             </div>
                             <div class="skill-item">
-                                <i class="fab fa-php skill-icon"></i>
-                                <span class="skill-name">PHPStorm</span>
+                                <i class="devicon-phpstorm-plain skill-icon"></i>
+                                <span class="skill-name">PhpStorm</span>
                             </div>
                             <div class="skill-item">
                                 <i class="fas fa-code skill-icon"></i>
@@ -287,6 +305,30 @@
                             <div class="skill-item">
                                 <i class="fas fa-bolt skill-icon"></i>
                                 <span class="skill-name">CodeCharge</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database skill-icon"></i>
+                                <span class="skill-name">SQL Clients</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-tools skill-icon"></i>
+                                <span class="skill-name">Browser Tools</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-postman-plain skill-icon"></i>
+                                <span class="skill-name">Postman</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="devicon-kibana-plain skill-icon"></i>
+                                <span class="skill-name">Kibana</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-network-wired skill-icon"></i>
+                                <span class="skill-name">Wireshark</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-pencil-ruler skill-icon"></i>
+                                <span class="skill-name">Balsamiq</span>
                             </div>
                             <div class="skill-item">
                                 <i class="fas fa-sitemap skill-icon"></i>
@@ -298,12 +340,11 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- AI Augmented Development -->
+                    <!-- AI-Augmented Development -->
                     <div class="skills-category ai-category">
                         <h3 class="category-title ai-category-title">
                             <i class="fas fa-wand-magic-sparkles"></i>
-                            AI Augmented Development
+                            AI-Augmented Development
                             <span class="ai-badge">Daily use</span>
                         </h3>
                         <p class="ai-category-subtitle">
@@ -312,6 +353,20 @@
                             quality and final decisions.
                         </p>
                         <div class="ai-tools-grid">
+                            <div class="ai-tool" style="--brand: #10a37f; --brand-glow: rgba(16, 163, 127, 0.5);">
+                                <div class="ai-tool-icon">
+                                    <img src="images/ai-tools/chatgpt.svg" alt="ChatGPT logo" loading="lazy">
+                                </div>
+                                <span class="ai-tool-name">ChatGPT</span>
+                                <span class="ai-tool-tag">OpenAI</span>
+                            </div>
+                            <div class="ai-tool" style="--brand: #10a37f; --brand-glow: rgba(16, 163, 127, 0.5);">
+                                <div class="ai-tool-icon">
+                                    <img src="images/ai-tools/codex.svg" alt="Codex logo" loading="lazy">
+                                </div>
+                                <span class="ai-tool-name">Codex</span>
+                                <span class="ai-tool-tag">OpenAI</span>
+                            </div>
                             <div class="ai-tool" style="--brand: #d97757; --brand-glow: rgba(217, 119, 87, 0.5);">
                                 <div class="ai-tool-icon">
                                     <img src="images/ai-tools/claude.svg" alt="Claude logo" loading="lazy">
@@ -321,10 +376,10 @@
                             </div>
                             <div class="ai-tool" style="--brand: #10a37f; --brand-glow: rgba(16, 163, 127, 0.5);">
                                 <div class="ai-tool-icon">
-                                    <img src="images/ai-tools/chatgpt.svg" alt="ChatGPT logo" loading="lazy">
+                                    <img src="images/ai-tools/cursor.svg" alt="Cursor logo" loading="lazy">
                                 </div>
-                                <span class="ai-tool-name">ChatGPT</span>
-                                <span class="ai-tool-tag">OpenAI</span>
+                                <span class="ai-tool-name">Cursor</span>
+                                <span class="ai-tool-tag">Code editor</span>
                             </div>
                             <div class="ai-tool" style="--brand: #4d6bfe; --brand-glow: rgba(77, 107, 254, 0.5);">
                                 <div class="ai-tool-icon">
@@ -351,199 +406,6 @@
                     </div>
                 </div>
             </div>
-            <div class="scroll-down" onclick="scrollToSection('experience')">
-                <i class="fas fa-chevron-down"></i>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section class="section dark-section" id="experience">
-            <div class="experience-content">
-                <h2 class="section-title">Work Experience</h2>
-                <div class="experience-list">
-                    <!-- Experience 1 -->
-                    
-
-                    <!-- Experience 2 -->
-                    <div class="experience-item">
-                        <h3 class="experience-title">Nokia's Altiplano Controller App</h3>
-                        <p class="experience-role">Senior Technical Specialist</p>
-                        <p class="experience-description">
-                            • Developed backend components of Altiplano Controller, an open software GUI platform connecting other Nokia's software units via RESTful APIs.
-                        </p>    
-                        <p class="experience-description">
-                            • Implemented Java-based microservices feature with JUnit testing, loaded on a Docker container and deployed on Kubernetes infrastructure.
-                        </p>
-                        <p class="experience-description">
-                            • Managed PODs configurations and orchestrated software interactions within Kubernetes environment.
-                        </p>
-                        <p class="experience-description">
-                            • Experience in Intent development logic, Microservices, Cloud based solutions, DevOps operations, Kibana search engine and Postman request engine.
-                        </p>
-                        <h4>Technologies Used:</h4>
-                        <div class="experience-tech">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">JUnit</span>
-                            <span class="tech-tag">Kubernetes</span>
-                            <span class="tech-tag">Docker</span>
-                            <span class="tech-tag">POD</span>
-                            <span class="tech-tag">Microservices</span>
-                            <span class="tech-tag">Postman API</span>
-                            <span class="tech-tag">Kibana</span>
-                            <span class="tech-tag">Git</span>
-                            <span class="tech-tag">Microsoft Visual Studio Code</span>
-                        </div>
-                    </div>
-
-                    <!-- Experience 3 -->
-                    <div class="experience-item">
-                        <h3 class="experience-title">Nokia's WebCT and ASLM Apps</h3>
-                        <p class="experience-role">Software Engineer</p>
-                        <p class="experience-description">
-                            • Worked mainly as Full-stack developer of WebCT (2016-2021), a software that provided a GUI to administer X-Haul microwave products. Back-end development of WebCT in Lua and DB handling with Lua-Sqlite3. Front-end development in Javascript, jQuery, HTML5, CSS, and Bootstrap framework. 
-                        </p>
-                        <p class="experience-description">
-                            • Side project development of ASLM (2018-2021), an app that produces licenses for all X-Haul products, in Java with JUnit testing in the back-end and engineered React-based components in the front-end.
-                        </p>
-                        <p class="experience-description">
-                            • Involved with the full circle of a feature's production. Creation and reviewing of features' code, software architectural designs, Low Level Design, mock-ups, CuDo documents. Developing at least one feature per release while following a biannual release schedule.
-                        </p>
-                        <p class="experience-description">
-                            • Peer reviewing of Code, Use Cases, Test Strategy and Test Cases, like also full-stack Unit Testing and debugging of code.
-                        </p>
-                        <h4>Technologies Used:</h4>
-                        <div class="experience-tech">
-                            <span class="tech-tag">Lua</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">jQuery</span>
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">React.js</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">HTML5</span>
-                            <span class="tech-tag">SQL</span>
-                            <span class="tech-tag">Bootstrap</span>
-                            <span class="tech-tag">Unit Testing</span>
-                            <span class="tech-tag">JUnit</span>
-                            <span class="tech-tag">JSON</span>
-                            <span class="tech-tag">Debugging</span>
-                            <span class="tech-tag">Git</span>
-                            <span class="tech-tag">SVN</span>
-                            <span class="tech-tag">Regex</span>
-                            <span class="tech-tag">Browsers' Web Developers Tools</span>
-                            <span class="tech-tag">Low-Level Design</span>
-                            <span class="tech-tag">Balsamiq</span>
-                            <span class="tech-tag">Eclipse</span>
-                            <span class="tech-tag">Jenkins</span>
-                            <span class="tech-tag">DBVisualizer</span>
-                            <span class="tech-tag">DB browser for SQLite</span>
-                            <span class="tech-tag">CI</span>
-                            <span class="tech-tag">XML</span>
-                            <span class="tech-tag">Linux</span>
-                            <span class="tech-tag">Agile</span>
-                        </div>
-                    </div>
-
-                    <!-- Experience 4 -->
-                    <div class="experience-item">
-                        <h3 class="experience-title">Nokia's FMANG App</h3>
-                        <p class="experience-role">Software Engineer</p>
-                        <p class="experience-description">
-                            • Worked as a Full-stack developer for FMANG, an app that was managing Nokia's FlexiNG network product, offering mainly a GUI to monitor all kind of alarms, statistics and product’s health, like also managing all kind of product’s configuration.
-                        </p>
-                        <p class="experience-description">
-                            • Contributed to back-end development of new features released on a biannual schedule in Java and Java EE Development toolset (JSF/Primefaces, Spring, Hibernate, Maven, Tomcat, Jenkins, Junit), while maintaining code quality through peer reviews of code.
-                        </p>
-                        <p class="experience-description">
-                            • Development of the front-end in JavaScript, HTML, CSS.
-                        </p>
-                        <p class="experience-description">
-                            • Led complete GUI redesign initiative after company’s rebranding and resolved with the help of the team a critical system-wide bug affecting application stability.
-                        </p>
-                        <h4>Technologies Used:</h4>
-                        <div class="experience-tech">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">JSON</span>
-                            <span class="tech-tag">SQL</span>
-                            <span class="tech-tag">JUnit</span>
-                            <span class="tech-tag">JSF/Primefaces</span>
-                            <span class="tech-tag">Hibernate</span>
-                            <span class="tech-tag">Spring MVC</span>
-                            <span class="tech-tag">Regex</span>
-                            <span class="tech-tag">Eclipse</span>
-                            <span class="tech-tag">Navicat</span>
-                            <span class="tech-tag">DBVisualizer</span>
-                            <span class="tech-tag">DB browser for SQLite</span>
-                            <span class="tech-tag">Browsers' Web Developers Tools</span>
-                            <span class="tech-tag">Jenkins</span>
-                            <span class="tech-tag">XML</span>
-                            <span class="tech-tag">Agile</span>
-                        </div>
-                    </div>
-
-                    <!-- Experience 5 -->
-                    <div class="experience-item">
-                        <h3 class="experience-title">Nokia's FlexiNG Product</h3>
-                        <p class="experience-role">E&V Tester</p>
-                        <p class="experience-description">
-                            • Managed CI/CD Test Suite of 400+ test cases for Nokia's LTE network gateway (FlexiNG). 
-                        </p>
-                        <p class="experience-description">
-                            • Implemented automated testing using Robot Framework with daily CI/CD reporting.
-                        </p>
-                        <p class="experience-description"> 
-                            • Enhanced testing coverage by developing new test cases and improving existing ones.
-                        </p>
-                        <h4>Technologies Used:</h4>
-                        <div class="experience-tech">
-                            <span class="tech-tag">Robot Framework</span>
-                            <span class="tech-tag">CI/CD</span>
-                            <span class="tech-tag">Test Case Generation</span>
-                            <span class="tech-tag">Bash</span>
-                            <span class="tech-tag">Wireshark</span>
-                            <span class="tech-tag">Linux</span>
-                            <span class="tech-tag">Agile</span>
-                        </div>
-                    </div>
-
-                    <!-- Experience 6 -->
-                    <div class="experience-item">
-                        <h3 class="experience-title">Cybertechnics' Modus CMS</h3>
-                        <p class="experience-role">Web Programmer / Developer</p>
-                        <p class="experience-description">
-                            • Full-stack development of Modus CMS using PHP, MySQL, JavaScript, HTML and CSS.
-                        </p>
-                        <p class="experience-description">
-                            • Managed back-end administration and development of CMS' modules and components.
-                        </p>
-                        <p class="experience-description">
-                            • Updating and debugging CMS’ code and executed database operations, upon customers requests.
-                        </p>
-                        <p class="experience-description">
-                            • Implemented RAFM (Restricted Access File Manager) filesystem and integration of Ajaxplorer GUI into Modus CMS.
-                        </p>
-                        <h4>Technologies Used:</h4>
-                        <div class="experience-tech">
-                            <span class="tech-tag">PHP</span>
-                            <span class="tech-tag">SQL</span>
-                            <span class="tech-tag">MySQL</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">JSON</span>
-                            <span class="tech-tag">CMS</span>
-                            <span class="tech-tag">CodeCharge Studio</span>
-                            <span class="tech-tag">PhpStorm</span>
-                            <span class="tech-tag">Regex</span>
-                            <span class="tech-tag">Browsers' Web Developers Tools</span>
-                            <span class="tech-tag">DBVisualizer</span>
-                            <span class="tech-tag">XML</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
             <div class="scroll-down" onclick="scrollToSection('projects')">
                 <i class="fas fa-chevron-down"></i>
             </div>
@@ -555,11 +417,11 @@
                 <h2 class="section-title">Projects</h2>
 
                 <!-- Project 5: SafetyFirst Dashboard               -->
-                <div class="project-item">
+                <div class="project-item featured-project">
                     <!-- Project Header -->
                     <div class="project-header">
                         <h3 class="project-title">🦺 SafetyFirst Dashboard</h3>
-                        <p class="project-role">Frontend Developer Project</p>
+                        <p class="project-role">Featured independent project</p>
                     </div>
                     
                     <!-- Image Carousel -->
@@ -605,22 +467,18 @@
                     
                     <!-- Description -->
                     <div class="project-description">
-                        <p><strong>Interactive construction site safety supervision dashboard.</strong> 
-                        This is a fully functional frontend application that demonstrates how a supervisor 
-                        would monitor a factory floor. It provides real-time worker monitoring, PPE compliance 
-                        analysis, incident detection, and personalized recommendations in light and dark modes.</p>
-                        <p>The application uses <strong>static mock data (JSON)</strong> to simulate a live 
-                        data feed from robots (Unitree), wearable sensors, and incident logs. 
-                        <strong>Loading skeletons</strong> are implemented to enhance the user experience 
-                        during data fetching, showcasing a production-ready approach to frontend development.</p>
+                        <p><strong>Interactive workplace safety dashboard</strong> for monitoring incidents and compliance with personal protective equipment (PPE) requirements across sites, roles and individual workers.</p>
+                        <p>The React and TypeScript frontend uses simulated workplace data. Supervisors can filter worker records in MUI X Data Grid and explore compliance trends in interactive charts built with Recharts. The interface supports light and dark modes and uses loading skeletons while data loads.</p>
+                        <p><strong>Backend development.</strong> The repository includes a Node.js and Express.js REST API for managing alerts. The client and server share TypeScript data contracts through data transfer objects (DTOs). The backend includes HTTP error handling and integration tests. The full-stack transition is ongoing. The live demo showcases the simulated dashboard and may not include the alert API.</p>
+                        <p><strong>Key Features</strong></p>
                         <ul>
-                            <li><strong>Dashboard:</strong> KPI cards, worker table with search/filter, alerts panel</li>
-                            <li><strong>Workers:</strong> 30-day compliance trend, biometrics, incidents & violations log</li>
-                            <li><strong>Role Analysis:</strong> Compliance rate comparison by role, top violations per role</li>
-                            <li><strong>Sites:</strong> Site summary, 6-month compliance trend, risk zone map</li>
-                            <li><strong>Incidents:</strong> Monthly incident trend, distribution by shift hour</li>
-                            <li><strong>Robot Unitree:</strong> Simulated camera feed, robot status, patrol route</li>
-                            <li><strong>Recommendations:</strong> Personalized PPE recommendations per worker</li>
+                            <li><strong>Dashboard:</strong> KPI cards, a searchable and filterable worker table, and an alerts panel.</li>
+                            <li><strong>Workers:</strong> 30-day compliance trends, biometric readings, and a log of incidents and violations.</li>
+                            <li><strong>Role Analysis:</strong> Compliance rates across roles and the most frequent violations for each role.</li>
+                            <li><strong>Sites:</strong> Site summaries, six-month compliance trends and a risk zone map.</li>
+                            <li><strong>Incidents:</strong> Monthly incident trends and a breakdown by hour of the shift.</li>
+                            <li><strong>Robot Unitree:</strong> A simulated camera feed, robot status and patrol route.</li>
+                            <li><strong>Recommendations:</strong> Personalized PPE recommendations for each worker.</li>
                         </ul>
                     </div>
 
@@ -631,7 +489,11 @@
                             <span class="tech-tag">React 19</span>
                             <span class="tech-tag">TypeScript</span>
                             <span class="tech-tag">Vite</span>
-                            <span class="tech-tag">Material UI</span>
+                            <span class="tech-tag">Material UI (MUI)</span>
+                            <span class="tech-tag">MUI X Data Grid</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">REST API</span>
                             <span class="tech-tag">React Router</span>
                             <span class="tech-tag">Recharts</span>
                             <span class="tech-tag">Emotion</span>
@@ -653,7 +515,7 @@
                 <div class="project-item">
                     <div class="project-header">
                         <h3 class="project-title">LiveDataViewer App</h3>
-                        <p class="project-role">Full-Stack Development Project</p>
+                        <p class="project-role">Independent full-stack project</p>
                     </div>
                     
                     <div class="project-screenshot">
@@ -668,10 +530,10 @@
                     </div>
                     
                     <div class="project-description">
-                        <p><strong>Real-time data stream monitoring dashboard</strong> with high-frequency WebSocket integration and optimized performance.</p>
-                        <p>A full-stack web application that demonstrates handling of high-frequency real-time data (200 messages/second) through a WebSocket connection. Features an interactive AG Grid table with virtual scrolling, efficient data batching (10 UI updates/sec), and manual connection controls. Optimized React rendering with <code>useCallback</code>, <code>useMemo</code>, and <code>useRef</code> hooks for smooth UI performance.</p>
+                        <p><strong>Real-time data monitoring dashboard</strong> that displays a high-frequency WebSocket stream in an interactive table.</p>
+                        <p>The Node.js and Express.js backend simulates a stream of 200 messages per second. The React client buffers incoming messages and batches them into 10 UI updates per second, so each message does not trigger a separate render. Custom React Hooks use <code>useRef</code> to hold the buffer and WebSocket connection and <code>useCallback</code> to keep message handlers stable. The table uses <code>useMemo</code> to reuse column definitions.</p>
                         <ul>
-                            <li><strong>Key Features:</strong> 200 msg/sec WebSocket stream, Batching mechanism for performance (10 updates/sec), AG Grid with sorting &amp; resizing, Manual Connect/Disconnect controls, Auto-reconnection on unexpected disconnect, Responsive design with Tailwind CSS.</li>
+                            <li><strong>Key Features:</strong> AG Grid virtualizes rows to limit rendering work and supports sorting and resizable columns. The grid retains the latest 300 rows. Users can connect and disconnect manually, and the app reconnects automatically after unexpected interruptions. Tailwind CSS adapts the layout to different screen sizes.</li>
                         </ul>
                     </div>
                     
@@ -704,7 +566,7 @@
                 <div class="project-item">
                     <div class="project-header">
                         <h3 class="project-title">My Questionnaire App</h3>
-                        <p class="project-role">Full-Stack Development Project</p>
+                        <p class="project-role">Independent full-stack project</p>
                     </div>
                     
                     <div class="project-screenshot">
@@ -721,10 +583,10 @@
                     </div>
                     
                     <div class="project-description">
-                        <p><strong>Dynamic questionnaire builder</strong> with real-time auto-save, drag-free reordering, and a clean, responsive UI.</p>
-                        <p>A full-stack web application that allows users to create, edit, reorder, and delete questions and their respective answers with seamless auto-save functionality. The app features a mobile-first, responsive design with robust state management and a RESTful API backend.</p>
+                        <p><strong>Full-stack questionnaire builder</strong> with automatic saving and visual feedback as users edit a mobile-friendly form.</p>
+                        <p>Users can create, view, edit and delete questions and their answers. React manages the dynamic form state, keeping answers with their questions when users move them up or down. The frontend sends changes to a Node.js and Express.js REST API, which uses Knex.js to store and retrieve questionnaire data in PostgreSQL.</p>
                         <ul>
-                            <li><strong>Key Features:</strong> CRUD operations for questions and answers, auto-save with visual feedback, question limit (max 10), answer validation (must contain at least one word), reordering with up/down arrows, mobile-first responsive design.</li>
+                            <li><strong>Key Features:</strong> Up and down arrows for reordering, a maximum of ten questions, validation requiring at least one word per answer, and a visible save status in a mobile-first responsive layout.</li>
                         </ul>
                     </div>
                     
@@ -750,10 +612,10 @@
                             <i class="fas fa-external-link-alt"></i> Live Demo
                         </a>
                         <a href="https://github.com/ckapsalis2710/questionnaire-app" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                            <i class="fab fa-github"></i> View Front-end Code
+                            <i class="fab fa-github"></i> View Frontend Code
                         </a>
                         <a href="https://github.com/ckapsalis2710/questionnaire-app_api" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                            <i class="fab fa-github"></i> View Back-end Code
+                            <i class="fab fa-github"></i> View Backend Code
                         </a>
                     </div>
                 </div>
@@ -762,7 +624,7 @@
                 <div class="project-item">
                     <div class="project-header">
                         <h3 class="project-title">Face Recognition App</h3>
-                        <p class="project-role">Full-Stack Developement Project</p>
+                        <p class="project-role">Independent full-stack project</p>
                     </div>
                     
                     <div class="project-screenshot">
@@ -778,17 +640,17 @@
                     </div>
                     
                     <div class="project-description">
-                        <p><strong>AI-powered face detection application</strong> with secure user authentication and session management.</p>
-                        <p>A full-stack web application that leverages the Clarifai Machine Learning API to detect human faces in uploaded images. Features user registration with secure JWT authentication, Redis-based session management for optimal performance, and PostgreSQL database for persistent storage. Implements RESTful API architecture with Express.js backend and React frontend.</p>
+                        <p><strong>Full-stack face detection application</strong> that locates faces in images supplied by users.</p>
+                        <p>The responsive React frontend sends image requests to a REST API built with Node.js and Express.js. The backend calls the Clarifai Machine Learning API for face detection and returns the results to the frontend for display.</p>
                         <ul>
-                            <li><strong>Key Features:</strong> AI face detection, JWT authentication, Redis sessions, PostgreSQL database, RESTful API, responsive design.</li>
+                            <li><strong>Key Features:</strong> Users can register and sign in. The backend hashes passwords with bcrypt, authenticates requests with JSON Web Tokens (JWTs), manages sessions in Redis and stores account data in PostgreSQL.</li>
                         </ul>
                     </div>
                     
                     <div class="project-tech">
                         <h4>Technologies Used:</h4>
                         <div class="tech-tags">
-                            <span class="tech-tag">Javascript</span>
+                            <span class="tech-tag">JavaScript</span>
                             <span class="tech-tag">React.js</span>
                             <span class="tech-tag">Node.js</span>
                             <span class="tech-tag">Express</span>
@@ -797,7 +659,8 @@
                             <span class="tech-tag">Session Management</span>
                             <span class="tech-tag">Redis</span>
                             <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">Machine Learning API</span>
+                            <span class="tech-tag">Clarifai API</span>
+                            <span class="tech-tag">bcrypt</span>
                             <span class="tech-tag">CSS</span>
                             <span class="tech-tag">HTML</span>
                         </div>
@@ -808,10 +671,10 @@
                             <i class="fas fa-external-link-alt"></i> Live Demo
                         </a>
                         <a href="https://github.com/ckapsalis2710/face-recognition-brain" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                            <i class="fab fa-github"></i> View Front-end Code
+                            <i class="fab fa-github"></i> View Frontend Code
                         </a>
                         <a href="https://github.com/ckapsalis2710/face-recognition-brain-api" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                            <i class="fab fa-github"></i> View Back-end Code
+                            <i class="fab fa-github"></i> View Backend Code
                         </a>
                     </div>
                 </div>
@@ -820,7 +683,7 @@
                 <div class="project-item">
                     <div class="project-header">
                         <h3 class="project-title">Robofriends App</h3>
-                        <p class="project-role">React Development Project</p>
+                        <p class="project-role">Independent React project</p>
                     </div>
                     
                     <div class="project-screenshot">
@@ -832,10 +695,11 @@
                     </div>
                     
                     <div class="project-description">
-                        <p><strong>Robofriends App. A fast, responsive search application</strong> built with modern React patterns and PWA capabilities.</p>
-                        <p>A Progressive Web App that demonstrates real-time filtering and search functionality using data from a RESTful API. Implements Redux for predictable state management, TypeScript for type safety, and comprehensive testing with Jest and React Testing Library. Features offline functionality through service workers and optimized performance. Built also as an SSR app with Next.js.</p>
+                        <p><strong>Responsive robot directory</strong> that filters profiles in real time as users type.</p>
+                        <p>The original React app retrieves profiles from a REST API and uses Redux to manage application state. React components display the matching profiles as the search term changes. TypeScript provides type safety, and automated tests use Jest and React Testing Library.</p>
                         <ul>
-                            <li><strong>Key Features:</strong> Real-time search, Redux state management, PWA offline support, comprehensive test coverage, fully responsive design.</li>
+                            <li><strong>Key Features:</strong> Instant search and a responsive profile grid. The React version is a Progressive Web App (PWA) that uses service workers for offline access.</li>
+                            <li><strong>Separate Next.js version:</strong> Uses server-side rendering (SSR) to generate the initial page on the server.</li>
                         </ul>
                     </div>
                     
@@ -871,9 +735,168 @@
                     </div>
                 </div>
 
-                <div class="scroll-down" onclick="scrollToSection('contact')">
+                <div class="scroll-down" onclick="scrollToSection('experience')">
                     <i class="fas fa-chevron-down"></i>
                 </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section dark-section" id="experience">
+            <div class="experience-content">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="experience-list">
+                    <div class="experience-item">
+                        <h3 class="experience-title">Nokia's Altiplano Controller App</h3>
+                        <p class="experience-role">Senior Technical Specialist<span>December 2021 – October 2022</span></p>
+                        <ul class="experience-description">
+                            <li>Developed backend components of Altiplano Controller, a software platform integrating Nokia's network management systems through RESTful APIs.</li>
+                            <li>Implemented Java-based microservice functionality with JUnit testing, containerized using Docker and deployed within a Kubernetes environment.</li>
+                            <li>Managed Kubernetes pod configurations and worked extensively with containerized services and their interactions within the Kubernetes infrastructure.</li>
+                            <li>Gained hands-on experience in intent-based development, microservices, cloud-based solutions and DevOps operations, including log analysis and troubleshooting using Kibana and API testing with Postman, within a technology stack that included Elasticsearch, Apache Kafka and Grafana.</li>
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">JUnit</span>
+                            <span class="tech-tag">Kubernetes</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Kubernetes pods</span>
+                            <span class="tech-tag">Microservices</span>
+                            <span class="tech-tag">Postman API</span>
+                            <span class="tech-tag">Kibana</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">Microsoft Visual Studio Code</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-title">Nokia's WebCT and ASLM Apps</h3>
+                        <p class="experience-role">Software Engineer<span>September 2016 – December 2021</span></p>
+                        <ul class="experience-description">
+                            <li>Full-stack development and maintenance of WebCT (2016–2021), a software application providing a GUI for managing X-Haul microwave products. Developed the backend of WebCT in Lua and handled database operations using Lua-SQLite3.</li>
+                            <li>Developed and maintained the WebCT frontend using JavaScript, jQuery, HTML5, CSS3 and Bootstrap.</li>
+                            <li>Contributed to the development of ASLM (2018–2021), an application for generating licenses for X-Haul products, working on Java backend functionality with JUnit testing and contributing to React-based frontend enhancements.</li>
+                            <li>Participated in the full feature development lifecycle, including implementation, code reviews, software architecture, low-level design, mock-ups and CuDo documentation. Developed at least one feature per release within a biannual release cycle.</li>
+                            <li>Conducted peer reviews of code, use cases, test strategies and test cases.</li>
+                            <li>Performed unit testing and debugging across the frontend and backend.</li>
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Lua</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">jQuery</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">Unit Testing</span>
+                            <span class="tech-tag">JUnit</span>
+                            <span class="tech-tag">JSON</span>
+                            <span class="tech-tag">Debugging</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">SVN</span>
+                            <span class="tech-tag">Regex</span>
+                            <span class="tech-tag">Browser Developer Tools</span>
+                            <span class="tech-tag">Low-Level Design</span>
+                            <span class="tech-tag">Balsamiq</span>
+                            <span class="tech-tag">Eclipse</span>
+                            <span class="tech-tag">Jenkins</span>
+                            <span class="tech-tag">DBVisualizer</span>
+                            <span class="tech-tag">DB browser for SQLite</span>
+                            <span class="tech-tag">CI</span>
+                            <span class="tech-tag">XML</span>
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">Agile</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-title">Nokia's FMANG App</h3>
+                        <p class="experience-role">Software Engineer<span>June 2015 – August 2016</span></p>
+                        <ul class="experience-description">
+                            <li>Full-stack development of the FMANG application, a comprehensive monitoring and configuration management system for Nokia's FlexiNG product.</li>
+                            <li>Contributed to backend development of new features released on a biannual schedule in Java and Java EE development stack (JSF/PrimeFaces, Spring, Hibernate, Maven, Tomcat, Jenkins, JUnit), while maintaining code quality through peer code reviews.</li>
+                            <li>Developed the frontend using JavaScript, HTML and CSS.</li>
+                            <li>Implemented a complete GUI redesign following the company's rebranding and collaborated with the team to resolve a critical system-wide bug affecting application stability.</li>
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">JSON</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">JUnit</span>
+                            <span class="tech-tag">JSF/Primefaces</span>
+                            <span class="tech-tag">Hibernate</span>
+                            <span class="tech-tag">Spring MVC</span>
+                            <span class="tech-tag">Regex</span>
+                            <span class="tech-tag">Eclipse</span>
+                            <span class="tech-tag">Navicat</span>
+                            <span class="tech-tag">DBVisualizer</span>
+                            <span class="tech-tag">DB browser for SQLite</span>
+                            <span class="tech-tag">Browser Developer Tools</span>
+                            <span class="tech-tag">Jenkins</span>
+                            <span class="tech-tag">XML</span>
+                            <span class="tech-tag">Agile</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-title">Nokia's FlexiNG Product</h3>
+                        <p class="experience-role">E&V Tester<span>October 2014 – May 2015</span></p>
+                        <ul class="experience-description">
+                            <li>Managed CI/CD test suite of 400+ test cases for Nokia's LTE network gateway (FlexiNG).</li>
+                            <li>Implemented automated testing using Robot Framework with daily CI/CD reporting.</li>
+                            <li>Enhanced testing coverage by developing new test cases and improving existing ones.</li>
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Robot Framework</span>
+                            <span class="tech-tag">CI/CD</span>
+                            <span class="tech-tag">Test Case Generation</span>
+                            <span class="tech-tag">Bash</span>
+                            <span class="tech-tag">Wireshark</span>
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">Agile</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-title">Cybertechnics' Modus CMS</h3>
+                        <p class="experience-role">Web Programmer / Developer<span>December 2012 – January 2014</span></p>
+                        <ul class="experience-description">
+                            <li>Developed full-stack features for Modus CMS using PHP and MySQL on the backend, and JavaScript, HTML and CSS on the frontend.</li>
+                            <li>Managed backend administration and development of CMS' modules and components.</li>
+                            <li>Updated and debugged CMS code and performed database operations in response to customer requests.</li>
+                            <li>Implemented RAFM (Restricted Access File Manager) filesystem and integration of Ajaxplorer GUI into Modus CMS.</li>
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                        <div class="experience-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">JSON</span>
+                            <span class="tech-tag">CMS</span>
+                            <span class="tech-tag">CodeCharge Studio</span>
+                            <span class="tech-tag">PhpStorm</span>
+                            <span class="tech-tag">Regex</span>
+                            <span class="tech-tag">Browser Developer Tools</span>
+                            <span class="tech-tag">DBVisualizer</span>
+                            <span class="tech-tag">XML</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down" onclick="scrollToSection('contact')">
+                <i class="fas fa-chevron-down"></i>
             </div>
         </section>
 
@@ -904,7 +927,7 @@
             <div class="resume-content">
                 <div class="resume-box">
                     <h2 class="resume-title">My Resume</h2>
-                    <p style="margin-bottom: 30px; color: var(--light-text);">Download my complete resume that showcases all relevant info of my profile</p>
+                    <p style="margin-bottom: 30px; color: var(--light-text);">Download my resume for a summary of my experience, projects and education.</p>
                     <a href="Christos_Kapsalis_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn" download>Download Resume (PDF)</a>
                 </div>
             </div>
